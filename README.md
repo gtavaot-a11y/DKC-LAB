@@ -65,7 +65,7 @@ The engine lives in [`Source/VoiceEngine.h`](Source/VoiceEngine.h) and has no fr
 
 ## Build from source
 
-Requires CMake ≥ 3.22 and a C++17 compiler. JUCE 7 is downloaded automatically.
+Requires CMake ≥ 3.22 and a C++17 compiler. JUCE 8 is downloaded automatically.
 
 ```bash
 cmake -B build -DCMAKE_BUILD_TYPE=Release
