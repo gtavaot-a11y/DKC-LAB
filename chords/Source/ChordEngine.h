@@ -22,6 +22,8 @@
 namespace dkc
 {
 
+constexpr double kPi = 3.14159265358979323846;   // M_PI is not defined by MSVC
+
 //==============================================================================
 struct ChordQuality
 {
@@ -153,7 +155,7 @@ public:
         while ((1 << levels) < n) ++levels;
         twiddle.resize ((size_t) n / 2);
         for (int i = 0; i < n / 2; ++i)
-            twiddle[(size_t) i] = std::polar (1.0f, -2.0f * (float) M_PI * (float) i / (float) n);
+            twiddle[(size_t) i] = std::polar (1.0f, -2.0f * (float) kPi * (float) i / (float) n);
         rev.resize ((size_t) n);
         for (int i = 0; i < n; ++i)
         {
@@ -212,7 +214,7 @@ public:
         fft.prepare (fftSize);
         window.resize ((size_t) fftSize);
         for (int i = 0; i < fftSize; ++i)
-            window[(size_t) i] = 0.5f - 0.5f * std::cos (2.0f * (float) M_PI * (float) i / (float) fftSize);
+            window[(size_t) i] = 0.5f - 0.5f * std::cos (2.0f * (float) kPi * (float) i / (float) fftSize);
         ring.assign ((size_t) fftSize, 0.0f);
         spec.resize ((size_t) fftSize);
         db.resize ((size_t) fftSize / 2 + 1);

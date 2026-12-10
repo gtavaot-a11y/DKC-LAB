@@ -51,7 +51,7 @@ int main()
                     {
                         const double fh = f0 * h * std::sqrt (1 + 0.0002 * h * h);   // slight piano inharmonicity
                         if (fh > sr * 0.45) break;
-                        x += env * std::sin (2 * M_PI * fh * t) * std::pow (0.6, h - 1) * std::exp (-t * 0.4 * h);
+                        x += env * std::sin (2 * dkc::kPi * fh * t) * std::pow (0.6, h - 1) * std::exp (-t * 0.4 * h);
                     }
                 }
                 buf.push_back ((float) (0.08 * x) + noise (rng));
