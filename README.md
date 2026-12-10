@@ -3,6 +3,8 @@
 Sing, hum or beatbox a melody into your mic and **DKC LAB** turns it into MIDI notes in real time.
 Use it to play any synth with your voice, or record a take and drag it straight into the FL Studio piano roll.
 
+> **New:** [**DKC CHORDS**](chords/) — polyphonic audio → MIDI with live chord + key detection, in the `chords/` folder.
+
 ![formats](https://img.shields.io/badge/format-VST3%20%7C%20AU-00e5a8) ![os](https://img.shields.io/badge/Windows%20%7C%20macOS-x64%20%2F%20arm64-0b0d12)
 
 ## Download
